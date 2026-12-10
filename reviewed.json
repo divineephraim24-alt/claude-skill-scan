@@ -1,4 +1,5 @@
-{"ffmpeg": {"digest": "f7e32966ba568289", "verdict": "APPROVE", "note": "instructions only"}, "skill-inspector": {"digest": "7ee4fd8df9f38aa5", "verdict": "APPROVE", "note": "instructions only"},
+{"ffmpeg": {"digest": "f7e32966ba568289", "verdict": "APPROVE", "note": "instructions only"},
+"skill-inspector": {"digest": "7ee4fd8df9f38aa5", "verdict": "APPROVE", "note": "instructions only"},
 "ai-story-shorts": {"digest": "b0679c7ee793cf6a", "verdict": "APPROVE", "note": "local ffmpeg only"},
 "faceless-shorts": {"digest": "3d35fdfe31b33497", "verdict": "CAUTION", "note": "unpinned pip; public temp host on YouTube upload; rm flags are own temp files"},
 "plugin:watch-video": {"digest": "e111b05d0f7a007d", "verdict": "CAUTION", "note": "keys go only to own provider/Jira; pyc matches source"},
@@ -7,4 +8,5 @@
 "plugin:8cc1afaf-f7a8-48ad-be6f-c3d096b6329e": {"digest": "0d0df06568e46c97", "verdict": "APPROVE", "note": "official GitHub MCP; token goes only to GitHub"},
 "plugin:design-taste-frontend": {"digest": "3f5a96e09aa26c32", "verdict": "CAUTION", "note": "MIT tasteskill 2.5.1; runs local Chrome scripts and a Stop-hook gate only during its own builds; fetches public photos/icons/fonts; toolkit rules win"},
 "threejs": {"digest": "234e0065fa91ac14", "verdict": "APPROVE", "note": "instructions and one example page only; no licence stated, keep the toolkit repo private"},
-"plugin:ponytail": {"digest": "2df72df40f7e19e8", "verdict": "CAUTION", "note": "MIT ponytail 5.3.3, manual review (no SkillSpector); always-on hooks; reads ~/.claude/projects transcripts for local cost stats; writes ~/.config/ponytail; optional https webhook off by default, sends task names if set; edits statusline in ~/.claude"}}
+"plugin:ponytail": {"digest": "2df72df40f7e19e8", "verdict": "CAUTION", "note": "MIT ponytail 5.3.3, manual review (no SkillSpector); always-on hooks; reads ~/.claude/projects transcripts for local cost stats; writes ~/.config/ponytail; optional https webhook off by default, sends task names if set; edits statusline in ~/.claude"},
+"plugin:last30days": {"digest": "68ed1fa6f75a187a", "verdict": "CAUTION", "note": "MIT last30days 4.10.0, manual review (no SkillSpector); reads browser login cookies for x.com/reddit/truthsocial on local machines only; optional publish to api.ht-ml.app only with --publish; Stop hook archives briefs locally; optional API keys go to own providers"}}
